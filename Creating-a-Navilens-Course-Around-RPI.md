@@ -30,5 +30,5 @@ During the night the codes generally received enough light to be legible to the 
 
 ## Soundscape Integration
 
-The Soundscape app pulls up a recommendation of Navilens codes to scan whenever a user is within close distance to one. This is effective for all 5 Navilens Codes that were hung.
+The Soundscape-Navilens Integration works by having a Navilens suggestion on the main screen of the app, each time your location is relatively close to a Navilens code. Additionally, there is a callout for the building that states it has a Navilens code. Regarding the RPI Navilens Course, the on-screen notification appears relatively early comparatively to where a user would have to be to scan a Navilens code. The callout, however, is heard at a time when a user is capable of scanning the code. Additionally, given that the name of the building is read out by Soundscape, it is redundant to simply have the Navilens Code read out the name of the building. For future iterations of this course, the Navilens Codes should read out additional information to the building name (eg. Russell Sage Dining Hall: Inside are student dining services run by Sodexo and Sage Ballroom).
 
